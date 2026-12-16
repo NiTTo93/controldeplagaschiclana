@@ -1596,3 +1596,10 @@ img {
     display: none;
   }
 }
+
+/* Tablas de contenido (legionella) */
+.table-wrap{margin:18px 0}
+.content-table th{background:#f4f6f9;font-weight:700}
+.content-table td,.content-table th{vertical-align:top}
+.content-table tbody tr:nth-child(even) td{background:#fafbfd}
+@media (max-width:640px){.content-table{font-size:.85rem}}
